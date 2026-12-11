@@ -693,3 +693,91 @@
             }
         }
     
+        /* Research Section */
+        .research-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .research-card,
+        .project-card {
+            background: var(--white);
+            border-radius: 10px;
+            padding: 28px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.06);
+            border-top: 4px solid var(--secondary-color);
+        }
+
+        .research-card h4,
+        .project-card h4 {
+            color: var(--primary-color);
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+
+        .research-card p,
+        .project-card p {
+            color: var(--dark-gray);
+        }
+
+        .research-note {
+            margin-top: 30px;
+            color: var(--dark-gray);
+            max-width: 800px;
+        }
+
+        /* Skills groups */
+        .skills-groups {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 28px;
+        }
+
+        .skill-group h4 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tags span {
+            background: var(--light-gray);
+            border: 1px solid #e3e6ea;
+            color: var(--primary-color);
+            border-radius: 999px;
+            padding: 4px 12px;
+            font-size: 14px;
+        }
+
+        /* Projects */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .project-stack {
+            font-size: 13px;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+
+        .project-link {
+            display: inline-block;
+            margin-top: 14px;
+            color: var(--secondary-color);
+            font-weight: 500;
+            text-decoration: none;
+        }
+
+        .portfolio-subheading {
+            color: var(--primary-color);
+            text-align: center;
+            margin-bottom: 20px;
+        }
